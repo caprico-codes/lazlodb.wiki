@@ -3,8 +3,9 @@
 #### set source
 Define the source for creation & retrieval of databases
 ```sh
-lazlo => set source C://Users/public/Documents
+lazlo => set source C://Users/Public/Project
 ```
+#### Note : In windows pass the source in a Drive://dir/subdir format. In linux & mac you may follow the normal notation. Also keep in mind that you must have write permissions for the source.
 
 #### source
 Displays the current data source
