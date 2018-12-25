@@ -11,7 +11,11 @@
 ### UTILITIES
 * [Database Utilities](https://github.com/zaygozi/lazlodb/wiki/database-utilities)
 * [Document Utilities](https://github.com/zaygozi/lazlodb/wiki/document-utilities)
+* Bucket Utilities (Coming Soon)
+* Migration Utilities (Coming Soon)
 * [Logs](https://github.com/zaygozi/lazlodb/wiki/logging)
+
+### Check out these [examples](https://github.com/zaygozi/lazlodb/wiki/examples)
 
 ### For Developers
 * Entry Point : main.js
