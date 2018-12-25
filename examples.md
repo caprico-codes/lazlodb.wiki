@@ -1,8 +1,8 @@
 ## EXAMPLES
 #### These are some screenshots of lazlo cli in action !
 
-![Image 1](https://ibb.co/BcM4HLT)
+[[https://github.com/lazla/lazlodb/blob/master/screenshots/1.png]]
 
-![Image 2](https://ibb.co/92Wmmvd)
+[[https://github.com/lazla/lazlodb/blob/master/screenshots/2.png]]
 
-![Image 3](https://ibb.co/yVb51Ft)
+[[https://github.com/lazla/lazlodb/blob/master/screenshots/3.png]]
