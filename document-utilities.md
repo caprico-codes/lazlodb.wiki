@@ -51,13 +51,15 @@ lazlo => show all from doc1
 
 #### where clause 1
 Compare single property of a record with a single value. Displays all the records which fulfill the condition.
+
 Operators available:
 * = : check for equality
 * != : check for inequality
-* > : greater than operator
+* &gt; : greater than operator
 * < : lesser than operator
-* >= : greater than or equal to operator
+* &gt;= : greater than or equal to operator
 * <= : lesser than or equal to operator
+
 ```sh
 lazlo => show from doc1 where name = joe
 ```
@@ -67,16 +69,19 @@ lazlo => show from doc1 where age > 18
 
 #### where clause 2
 Compare dual properties of a record with dual values using a conjunction. Displays all the records which fulfill the condition.
+
 Operators available:
 * = : check for equality
 * != : check for inequality
-* > : greater than operator
+* &gt; : greater than operator
 * < : lesser than operator
-* >= : greater than or equal to operator
+* &gt;= : greater than or equal to operator
 * <= : lesser than or equal to operator
+
 Conjunctions available:
 * and
 * or
+
 ```sh
 lazlo => pick from doc1 where name = joe and age >= 18
 ```
