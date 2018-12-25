@@ -1,1 +1,1 @@
-## Examples
+## EXAMPLES
