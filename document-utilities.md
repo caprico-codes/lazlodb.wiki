@@ -93,6 +93,7 @@ If any property is not found, an error will be thrown
 
 #### where clause 3
 Compare two properties of a record. Displays all the records which fulfill the condition.
+
 Operators available:
 * = : check for equality
 * != : check for inequality
