@@ -66,6 +66,7 @@ lazlo => show from doc1 where name = joe
 ```sh
 lazlo => show from doc1 where age > 18
 ```
+If the property is not found, an error will be thrown
 
 #### where clause 2
 Compare dual properties of a record with dual values using a conjunction. Displays all the records which fulfill the condition.
@@ -88,6 +89,27 @@ lazlo => pick from doc1 where name = joe and age >= 18
 ```sh
 lazlo => pick from doc1 where name = jim or age < 21
 ```
+If any property is not found, an error will be thrown
+
+#### where clause 3
+Compare two properties of a record. Displays all the records which fulfill the condition.
+Operators available:
+* = : check for equality
+* != : check for inequality
+* &gt; : greater than operator
+* < : lesser than operator
+* &gt;= : greater than or equal to operator
+* <= : lesser than or equal to operator
+
+Consider this data
+```sh
+[{name:'tokyo', monday:10, tuesday:12},{name:'mumbai', monday:15, tuesday:15}]
+```
+Then we can compare properties like:
+```sh
+lazlo => identify from doc1 where monday = tuesday   //mumbai
+```
+If any property is not found, an error will be thrown
 
 #### update
 In update, you first identify a record using an unique property and value pair and then update it by changing an existing property or by adding a new property and value pair. If the property and value pair used for identification was not unique, lazlo will update all the records having that property-value pair.
