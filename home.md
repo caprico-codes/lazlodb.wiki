@@ -16,8 +16,3 @@
 * [Logs](https://github.com/zaygozi/lazlodb/wiki/logging)
 
 ### Check out these [examples](https://github.com/zaygozi/lazlodb/wiki/examples)
-
-### For Developers
-* Entry Point : main.js
-* Main database functions : functions.js
-* Document functions : doc-functions.js
