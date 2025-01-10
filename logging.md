@@ -11,7 +11,7 @@
 * DR : Data removal
 * DU : Data update
 
-#### View screenshots [here](https://github.com/zaygozi/lazlodb/wiki/examples)
+#### View screenshots [here](https://github.com/caprico-codes/lazlodb/wiki/examples)
 
 #### log
 This command displays the log file on the terminal
