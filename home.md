@@ -9,10 +9,8 @@
 * Documents are not human readable as they contain compressed msgpack encoded buffer.
 
 ### UTILITIES
-* [Database Utilities](https://github.com/zaygozi/lazlodb/wiki/database-utilities)
-* [Document Utilities](https://github.com/zaygozi/lazlodb/wiki/document-utilities)
-* Bucket Utilities (Coming Soon)
-* Migration Utilities (Coming Soon)
-* [Logs](https://github.com/zaygozi/lazlodb/wiki/logging)
+* [Database Utilities](https://github.com/caprico-codes/lazlodb/wiki/database-utilities)
+* [Document Utilities](https://github.com/caprico-codes/lazlodb/wiki/document-utilities)
+* [Logs](https://github.com/caprico-codes/lazlodb/wiki/logging)
 
-### Check out these [examples](https://github.com/zaygozi/lazlodb/wiki/examples)
+### Check out these [examples](https://github.com/caprico-codes/lazlodb/wiki/examples)
